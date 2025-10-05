@@ -1,0 +1,106 @@
+/* * {
+    font-family: "Fira Code", "Font Awesome 5 Free";
+    font-size: 12px;
+}
+
+#waybar {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border-bottom: 2px solid #89b4fa;
+}
+
+#workspaces button {
+    color: #cdd6f4;
+    padding: 0 5px;
+}
+
+#workspaces button.focused {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+
+#clock {
+    font-weight: bold;
+}
+
+#cpu, #memory, #network, #pulseaudio, #battery {
+    padding: 0 10px;
+} */
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "Nerd Font", "Papirus", "Symbols Nerd Font";
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: white;
+}
+
+.modules-right {
+    margin-right: 10px;
+}
+
+#window {
+    font-weight: bold;
+    font-family: "Ubuntu";
+}
+/*
+#workspaces {
+    padding: 0 5px;
+}
+*/
+
+#workspaces button {
+    padding: 0 5px;
+    background: transparent;
+    color: white;
+    border-top: 2px solid transparent;
+}
+
+#workspaces button.focused {
+    color: #c9545d;
+    border-top: 2px solid #c9545d;
+}
+
+#mode {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+
+#clock, #battery, #cpu, #memory, #network, #pulseaudio, #custom-spotify, #tray, #mode {
+    padding: 0 3px;
+    margin: 0 2px;
+}
+
+#clock {
+    font-weight: bold;
+}
+
+#custom-menu {
+    font-size: 16px;
+    padding: 0 10px;
+    color: #ffffff;
+    background-color: #3b4252;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: black;
+    }
+}
+
+
+
+#network.disconnected {
+    background: #f53c3c;
+}
+
+
+
+

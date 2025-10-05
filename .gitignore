@@ -1,0 +1,32 @@
+# Secrets and sensitive files
+shell/secrets.zsh
+**/secrets.*
+**/*.secret
+**/*_API_KEY
+**/*_TOKEN
+.env
+.env.*
+
+# Cache and temporary files
+**/.cache/
+**/*.log
+**/*.swp
+**/*~
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+*.bak
+*.backup
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Build artifacts
+pkg/
+src/
+*.tar.gz
+*.pkg.tar.zst
