@@ -1,0 +1,79 @@
+# dunst - Catppuccin Mocha
+# Source of truth: Obsidian vault -> dotfiles/Mocha Theme Reference.md, artboard 05.
+#
+# Blue (#89b4fa) = focus/normal, red (#f38ba8) = critical, surface1 (#45475a) = low.
+# dunst draws one frame colour around the whole box (no per-side border), so
+# urgency rides the full 2px frame rather than a left-edge stripe.
+
+[global]
+    monitor = 0
+    follow = mouse
+
+    # Geometry - top-right, clear of the 30-34px waybar
+    origin = top-right
+    offset = (12, 46)
+    width = 420
+    height = (0, 200)
+    gap_size = 8
+    notification_limit = 4
+    indicate_hidden = yes
+
+    # Shape - rounding matches the window radius target (8)
+    corner_radius = 8
+    frame_width = 2
+    padding = 14
+    horizontal_padding = 16
+    text_icon_padding = 12
+    separator_height = 2
+    separator_color = "#313244"
+
+    # Type - Cantarell is installed; the design's "Ubuntu" is not (falls back to FreeSans)
+    font = Cantarell 11
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    ellipsize = middle
+    ignore_newline = no
+    show_age_threshold = 60
+    stack_duplicates = true
+    hide_duplicate_count = false
+
+    # Icons
+    icon_position = left
+    min_icon_size = 0
+    max_icon_size = 26
+
+    # Progress bar (volume etc.)
+    progress_bar = true
+    progress_bar_height = 8
+    progress_bar_frame_width = 0
+    progress_bar_corner_radius = 4
+    highlight = "#89b4fa"
+
+    # Behaviour
+    idle_threshold = 120
+    sticky_history = yes
+    history_length = 20
+    mouse_left_click = close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
+
+[urgency_low]
+    background = "#1e1e2e"
+    foreground = "#a6adc8"
+    frame_color = "#45475a"
+    timeout = 4
+
+[urgency_normal]
+    background = "#1e1e2e"
+    foreground = "#cdd6f4"
+    frame_color = "#89b4fa"
+    timeout = 8
+
+[urgency_critical]
+    background = "#313244"
+    foreground = "#cdd6f4"
+    frame_color = "#f38ba8"
+    highlight = "#f38ba8"
+    timeout = 0
