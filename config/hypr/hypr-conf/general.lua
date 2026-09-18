@@ -1,14 +1,14 @@
 hl.config({
     general = {
         gaps_in     = 5,
-        gaps_out    = 20,
+        gaps_out    = 10,
         -- 1px at 27% alpha made the focused window essentially unreadable on a
         -- 3440px-wide panel. 2px at full alpha is the minimum that reads at a glance.
-        border_size = 2,
+        border_size = 3,
 
         col = {
-            active_border   = { colors = { "rgba(455885ee)", "rgba(eeeeeeee)" }, angle = 45 },
-            inactive_border = "rgba(595959aa)",
+            active_border   = { colors = { "rgba(89b4faff)", "rgba(b4befeff)" }, angle = 45 },  -- Mocha blue -> lavender
+            inactive_border = "rgba(45475aff)",                                               -- Mocha surface1
         },
 
         resize_on_border = true,

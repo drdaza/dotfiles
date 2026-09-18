@@ -1,6 +1,6 @@
 hl.config({
     decoration = {
-        rounding       = 5,
+        rounding       = 8,
         rounding_power = 2,
 
         active_opacity   = 1.0,
@@ -10,7 +10,7 @@ hl.config({
             enabled      = true,
             range        = 10,
             render_power = 3,
-            color        = "rgba(0, 0, 0, 0.8)",
+            color        = "rgba(11111baa)",
         },
 
         blur = {
