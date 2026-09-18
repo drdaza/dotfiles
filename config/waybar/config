@@ -1,34 +1,40 @@
-
-
 {
     "layer": "top",
     "position": "top",
-    "height": 30,
+    "height": 34,
     "width": 3440,
-    "modules-left": ["custom/menu", "hyprland/workspaces"],
-    "modules-center": ["clock"],
-    "modules-right": ["pulseaudio","cpu", "memory", "network"],
-    
+    "modules-left": [
+        "custom/menu",
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "pulseaudio",
+        "cpu",
+        "memory",
+        "network"
+    ],
     "font-family": "Ubuntu Nerd Font, Symbols Nerd Font",
-    
     "hyprland/workspaces": {
         "format": "{icon}",
         "format-icons": {
-            "1": "",  
-            "2": "",  
-            "active": "", 
-            "default": ""  
+            "1": "",
+            "2": "",
+            "active": "",
+            "default": ""
         }
     },
     "custom/menu": {
-        "format": "", 
+        "format": "",
         "tooltip": false,
         "on-click": "~/.config/waybar/scripts/menu_launcher.sh",
         "on-click-right": "notify-send 'Menú de apps personalizado'",
         "interval": 0
     },
     "clock": {
-        "format": "   {:%I:%M %p}",  
+        "format": "   {:%I:%M %p}",
         "interval": 60,
         "tooltip-format": "<tt>{calendar}</tt>",
         "calendar": {
@@ -43,8 +49,8 @@
     },
     "pulseaudio": {
         "scroll-step": 1,
-        "format": "{volume}% {icon}",
-        "format-muted": "", 
+        "format": "{volume}% <span color='#a6e3a1'>{icon}</span>",
+        "format-muted": "",
         "format-icons": {
             "headphone": "",
             "hands-free": "",
@@ -53,19 +59,22 @@
             "phone-muted": "",
             "portable": "",
             "car": "",
-            "default": ["", ""]
+            "default": [
+                "",
+                ""
+            ]
         }
     },
     "cpu": {
-        "format": "{usage}% "  
+        "format": "{usage}% <span color='#fab387'></span>"
     },
     "memory": {
-        "format": "{}% "  
+        "format": "{}% <span color='#cba6f7'></span>"
     },
     "network": {
-        "format-wifi": "{essid} ({signalStrength}%) ",  
-        "format-ethernet": "network: {ipaddr}/{cidr} ",  
-        "format-disconnected": "Disconnected "  
+        "format-wifi": "{essid} ({signalStrength}%) <span color='#74c7ec'></span>",
+        "format-ethernet": "network: {ipaddr}/{cidr} <span color='#74c7ec'></span>",
+        "format-disconnected": "Disconnected "
     },
     "tray": {
         "icon-size": 21,

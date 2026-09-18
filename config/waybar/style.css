@@ -1,106 +1,109 @@
-/* * {
-    font-family: "Fira Code", "Font Awesome 5 Free";
-    font-size: 12px;
-}
+/* waybar - Catppuccin Mocha
+ * Source of truth: Obsidian vault -> dotfiles/Mocha Theme Reference.md, artboards 02-03.
+ * Rule: blue (#89b4fa) means focus and only focus - here, the active workspace.
+ * Previous version (with your 18px edit) is in style.css.bak-pre-mocha.
+ */
 
-#waybar {
-    background-color: #1e1e2e;
-    color: #cdd6f4;
-    border-bottom: 2px solid #89b4fa;
-}
-
-#workspaces button {
-    color: #cdd6f4;
-    padding: 0 5px;
-}
-
-#workspaces button.focused {
-    background-color: #89b4fa;
-    color: #1e1e2e;
-}
-
-#clock {
-    font-weight: bold;
-}
-
-#cpu, #memory, #network, #pulseaudio, #battery {
-    padding: 0 10px;
-} */
 * {
+    font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font";
+    font-size: 14px;
     border: none;
     border-radius: 0;
-    font-family: "Nerd Font", "Papirus", "Symbols Nerd Font";
-    font-size: 13px;
     min-height: 0;
 }
 
 window#waybar {
-    background: transparent;
-    color: white;
+    background: #181825;                 /* mantle */
+    color: #cdd6f4;                      /* text */
+    border-bottom: 1px solid #11111b;    /* crust hairline - no blue line */
 }
 
-.modules-right {
-    margin-right: 10px;
-}
+.modules-left  { margin-left: 12px; }
+.modules-right { margin-right: 12px; }
 
-#window {
-    font-weight: bold;
-    font-family: "Ubuntu";
-}
-/*
-#workspaces {
-    padding: 0 5px;
-}
-*/
-
+/* ── Workspaces ─────────────────────────────────────────────────────────────
+ * hyprland/workspaces marks the current workspace with .active (the old CSS
+ * used .focused, which is Sway's class - so the highlight never applied).
+ * It has no .occupied class: the default button is the "occupied" look and
+ * .empty gets the dim look.
+ */
 #workspaces button {
-    padding: 0 5px;
+    min-width: 30px;
+    padding: 0 9px;
+    margin: 5px 2px;
+    border-radius: 6px;
+    background: #313244;                 /* surface0 - occupied */
+    color: #cdd6f4;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+#workspaces button.empty {
     background: transparent;
-    color: white;
-    border-top: 2px solid transparent;
+    color: #6c7086;                      /* overlay0 - glyph only, never body text */
 }
 
-#workspaces button.focused {
-    color: #c9545d;
-    border-top: 2px solid #c9545d;
+#workspaces button.active {
+    background: #89b4fa;                 /* blue = focus */
+    color: #1e1e2e;
+    font-weight: 700;
 }
 
-#mode {
-    background: #64727D;
-    border-bottom: 3px solid white;
+#workspaces button:hover {
+    background: #45475a;                 /* surface1 */
+    color: #b4befe;                      /* lavender */
 }
 
-#clock, #battery, #cpu, #memory, #network, #pulseaudio, #custom-spotify, #tray, #mode {
-    padding: 0 3px;
-    margin: 0 2px;
+#workspaces button.urgent {
+    background: #f38ba8;                 /* red */
+    color: #1e1e2e;
+}
+
+/* ── Chips ──────────────────────────────────────────────────────────────── */
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#custom-menu {
+    background: #313244;
+    color: #cdd6f4;
+    padding: 0 10px;
+    margin: 5px 3px;                     /* 24px chip inside the 34px bar */
+    border-radius: 6px;
 }
 
 #clock {
-    font-weight: bold;
+    background: transparent;
+    color: #cdd6f4;
+    font-weight: 700;
+    padding: 0 10px;
 }
 
 #custom-menu {
-    font-size: 16px;
-    padding: 0 10px;
-    color: #ffffff;
-    background-color: #3b4252;
-    border-radius: 5px;
-    margin: 0 5px;
+    color: #cba6f7;                      /* mauve */
+    padding: 0 9px;
 }
-
-@keyframes blink {
-    to {
-        background-color: #ffffff;
-        color: black;
-    }
-}
-
-
 
 #network.disconnected {
-    background: #f53c3c;
+    background: #f38ba8;
+    color: #1e1e2e;
+    font-weight: 700;
 }
 
+#pulseaudio.muted {
+    color: #6c7086;
+}
 
+#tray {
+    padding: 0 6px;
+}
 
+tooltip {
+    background: #1e1e2e;
+    border: 1px solid #45475a;
+    border-radius: 8px;
+}
 
+tooltip label {
+    color: #cdd6f4;
+}
