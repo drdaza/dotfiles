@@ -1,0 +1,16 @@
+local conf = os.getenv("HOME") .. "/.config/hypr/hypr-conf/"
+
+dofile(conf .. "monitor.lua")
+dofile(conf .. "autostart.lua")
+dofile(conf .. "env.lua")
+dofile(conf .. "general.lua")
+dofile(conf .. "decoration.lua")
+dofile(conf .. "animations.lua")
+dofile(conf .. "layout.lua")
+dofile(conf .. "input.lua")
+dofile(conf .. "device.lua")
+dofile(conf .. "gestures.lua")
+dofile(conf .. "cursor.lua")
+dofile(conf .. "keybinds.lua")
+dofile(conf .. "workspace.lua")
+dofile(conf .. "windowrules.lua")
