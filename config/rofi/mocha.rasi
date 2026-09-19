@@ -1,0 +1,150 @@
+/*
+ * mocha.rasi - Catppuccin Mocha theme for rofi (design artboard 06)
+ * Rule: blue (@accent) means focus and ONLY focus -> the selected row + caret.
+ */
+
+* {
+    bg:        #1e1e2e;   /* base     */
+    bg-alt:    #181825;   /* mantle   */
+    surface:   #313244;   /* surface0 */
+    fg:        #cdd6f4;   /* text     */
+    fg-dim:    #a6adc8;   /* subtext0 */
+    muted:     #6c7086;   /* overlay0 - placeholder only, never body text */
+    accent:    #89b4fa;   /* blue     */
+    on-accent: #1e1e2e;   /* base     */
+    mauve:     #cba6f7;
+    lavender:  #b4befe;
+    red:       #f38ba8;
+
+    font:             "JetBrainsMono Nerd Font 11";
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+window {
+    location:         center;
+    anchor:           center;
+    width:            760px;
+    border:           2px;
+    border-radius:    12px;
+    border-color:     @surface;
+    background-color: @bg;
+    padding:          0;
+}
+
+mainbox {
+    spacing:  0;
+    children: [ inputbar, message, listview ];
+}
+
+inputbar {
+    background-color: @bg-alt;
+    padding:          17px 20px;
+    spacing:          0;
+    children:         [ prompt, entry, num-filtered-rows, textbox-num-sep, num-rows ];
+}
+
+prompt {
+    text-color:     @mauve;
+    padding:        0 14px 0 0;
+    vertical-align: 0.5;
+}
+
+entry {
+    font:              "JetBrainsMono Nerd Font 12";
+    text-color:        @fg;
+    cursor:            text;
+    cursor-color:      @accent;
+    cursor-width:      2px;
+    placeholder:       "Search";
+    placeholder-color: @muted;
+    padding:           0 14px 0 0;
+    vertical-align:    0.5;
+}
+
+num-filtered-rows,
+num-rows {
+    font:           "JetBrainsMono Nerd Font 10";
+    text-color:     @fg-dim;
+    vertical-align: 0.5;
+}
+textbox-num-sep {
+    expand:         false;
+    str:            "/";
+    font:           "JetBrainsMono Nerd Font 10";
+    text-color:     @fg-dim;
+    vertical-align: 0.5;
+}
+
+message {
+    background-color: @bg-alt;
+    padding:          0 20px 12px 20px;
+}
+
+textbox {
+    text-color: @fg;
+}
+
+listview {
+    padding:      8px;
+    spacing:      4px;
+    lines:        6;
+    columns:      1;
+    fixed-height: true;
+    scrollbar:    false;
+    cycle:        true;
+    border:       0;
+}
+
+element {
+    padding:       10px 12px;
+    border-radius: 8px;
+    spacing:       14px;
+    children:      [ element-icon, element-text ];
+    cursor:        pointer;
+}
+
+element-icon {
+    size:             28px;
+    background-color: transparent;
+    text-color:       inherit;
+    vertical-align:   0.5;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    vertical-align:   0.5;
+    highlight:        bold;
+}
+
+/* resting rows: transparent, text #cdd6f4 */
+element normal.normal {
+    background-color: transparent;
+    text-color:       @fg;
+}
+/* crib: alternate rows lift to surface0 */
+element alternate.normal {
+    background-color: @surface;
+    text-color:       @fg;
+}
+element normal.active,
+element alternate.active {
+    text-color: @lavender;
+}
+element normal.urgent,
+element alternate.urgent {
+    text-color: @red;
+}
+
+/* focus - the only blue on screen */
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @accent;
+    text-color:       @on-accent;
+}
+error-message {
+    background-color: @bg;
+    padding:          12px 20px;
+}
