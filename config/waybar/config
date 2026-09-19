@@ -29,7 +29,7 @@
         "interval": 0
     },
     "clock": {
-        "format": "   {:%I:%M %p}",
+        "format": "󰅐   {:%I:%M %p}",
         "interval": 60,
         "tooltip-format": "<tt>{calendar}</tt>",
         "calendar": {
@@ -45,31 +45,32 @@
     "pulseaudio": {
         "scroll-step": 1,
         "format": "{volume}% <span color='#a6e3a1'>{icon}</span>",
-        "format-muted": "",
+        "format-muted": "󰝟",
         "format-icons": {
-            "headphone": "",
-            "hands-free": "",
-            "headset": "",
+            "headphone": "󰋋",
+            "hands-free": "󰋎",
+            "headset": "󰋎",
             "phone": "",
             "phone-muted": "",
             "portable": "",
             "car": "",
             "default": [
-                "",
-                ""
+                "󰕿",
+                "󰖀",
+                "󰕾"
             ]
         }
     },
     "cpu": {
-        "format": "{usage}% <span color='#fab387'></span>"
+        "format": "{usage}% <span color='#fab387'>󰻠</span>"
     },
     "memory": {
-        "format": "{}% <span color='#cba6f7'></span>"
+        "format": "{}% <span color='#cba6f7'></span>"
     },
     "network": {
-        "format-wifi": "{essid} ({signalStrength}%) <span color='#74c7ec'></span>",
-        "format-ethernet": "network: {ipaddr}/{cidr} <span color='#74c7ec'></span>",
-        "format-disconnected": "Disconnected "
+        "format-wifi": "{essid} ({signalStrength}%) <span color='#74c7ec'>󰖩</span>",
+        "format-ethernet": "network: {ipaddr}/{cidr} <span color='#74c7ec'>󰈀</span>",
+        "format-disconnected": "Disconnected 󰌙"
     },
     "tray": {
         "icon-size": 18,
