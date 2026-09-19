@@ -14,20 +14,15 @@
         "pulseaudio",
         "cpu",
         "memory",
-        "network"
+        "network",
+        "tray"
     ],
     "font-family": "Ubuntu Nerd Font, Symbols Nerd Font",
     "hyprland/workspaces": {
-        "format": "{icon}",
-        "format-icons": {
-            "1": "",
-            "2": "",
-            "active": "",
-            "default": ""
-        }
+        "format": "{name}"
     },
     "custom/menu": {
-        "format": "",
+        "format": " ",
         "tooltip": false,
         "on-click": "~/.config/waybar/scripts/menu_launcher.sh",
         "on-click-right": "notify-send 'Menú de apps personalizado'",
@@ -77,7 +72,7 @@
         "format-disconnected": "Disconnected "
     },
     "tray": {
-        "icon-size": 21,
-        "spacing": 10
+        "icon-size": 18,
+        "spacing": 8
     }
 }

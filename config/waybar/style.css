@@ -82,6 +82,15 @@ window#waybar {
 #custom-menu {
     color: #cba6f7;                      /* mauve */
     padding: 0 9px;
+    min-width: 18px;                     /* glyph replaced by the Papirus logo */
+    background-image: url("file:///usr/share/icons/Papirus-Dark/24x24/apps/distributor-logo-archlinux.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 18px 18px;
+}
+
+#custom-menu:hover {
+    background-color: #45475a;           /* surface1 */
 }
 
 #network.disconnected {
