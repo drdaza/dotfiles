@@ -16,5 +16,9 @@ hl.config({
         -- This lets a fresh hyprlock re-acquire the lock, e.g. from a TTY:
         --   hyprctl --instance 0 dispatch 'hl.dsp.exec_cmd("hyprlock")'
         allow_session_lock_restore = true,
+        -- Safety: without these, once DPMS turns the screen off nothing can wake
+        -- it except another dpms command - which you cannot see to type.
+        key_press_enables_dpms   = true,
+        mouse_move_enables_dpms  = true,
     },
 })
