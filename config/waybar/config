@@ -24,7 +24,7 @@
     "custom/menu": {
         "format": " ",
         "tooltip": false,
-        "on-click": "~/.config/waybar/scripts/menu_launcher.sh",
+        "on-click": "rofi -show drun",
         "on-click-right": "notify-send 'Menú de apps personalizado'",
         "interval": 0
     },
