@@ -2,7 +2,7 @@ local home         = os.getenv("HOME")
 local terminal     = "kitty"
 local menu         = "rofi -show drun"
 local browser      = "brave"
-local cursor       = home .. "/.local/bin/appimages/cursor"
+local editor       = "zeditor"                 -- was: cursor AppImage (removed 2026-09-20)
 local devworkspace = home .. "/.config/hypr/scripts/launchWorkspaces/launch-workspace.sh"
 local mainMod      = "SUPER"
 
@@ -15,7 +15,7 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("kitty -e ranger"))
-hl.bind(mainMod .. " + X", hl.dsp.exec_cmd(cursor))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd(editor), { description = "Zed editor" })
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("GDK_BACKEND=x11 dbeaver"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(devworkspace))
 hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exit(), { description = "Exit Hyprland" })
