@@ -2,7 +2,7 @@
 -- 60Hz, so `mode = "preferred"` silently ran the display at a third of its
 -- capability. The mode is named explicitly here.
 hl.monitor({
-    output   = "DP-3",
+    output   = "desc:ASUSTek COMPUTER INC VG34VQ3B",
     mode     = "3440x1440@179.98",
     position = "0x0",
     scale    = 1,
