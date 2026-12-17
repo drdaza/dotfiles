@@ -18,10 +18,11 @@ hl.config({
 })
 
 -- Adaptive-Sync. The VG34VQ3B is a VRR panel; this was never enabled.
--- 1 = always on, 2 = fullscreen apps only.
+-- 1 = always on, 2 = fullscreen apps only. Always-on made this VA panel
+-- flicker on the desktop (refresh swings while typing), so games only.
 hl.config({
     misc = {
-        vrr = 1,
+        vrr = 2,
     },
 })
 
