@@ -64,6 +64,7 @@ window#waybar {
 #memory,
 #network,
 #pulseaudio,
+#custom-docker,
 #custom-menu {
     background: #313244;
     color: #cdd6f4;
@@ -98,6 +99,11 @@ window#waybar {
     color: #1e1e2e;
     font-weight: 700;
 }
+
+/* Docker (svc-panel): teal while containers run, plain while idle, dim when the daemon is off. */
+#custom-docker.active  { color: #94e2d5; }   /* teal */
+#custom-docker.off     { color: #6c7086; }   /* overlay0 */
+#custom-docker.error   { color: #f38ba8; }   /* red: blocked by systemd */
 
 #pulseaudio.muted {
     color: #6c7086;

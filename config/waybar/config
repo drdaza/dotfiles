@@ -15,6 +15,7 @@
         "cpu",
         "memory",
         "network",
+        "custom/docker",
         "tray"
     ],
     "font-family": "Ubuntu Nerd Font, Symbols Nerd Font",
@@ -71,6 +72,13 @@
         "format-wifi": "{essid} ({signalStrength}%) <span color='#74c7ec'>󰖩</span>",
         "format-ethernet": "network: {ipaddr}/{cidr} <span color='#74c7ec'>󰈀</span>",
         "format-disconnected": "Disconnected 󰌙"
+    },
+    "custom/docker": {
+        "exec": "~/.local/bin/svc-panel status docker",
+        "return-type": "json",
+        "interval": 10,
+        "signal": 8,
+        "on-click": "~/.local/bin/svc-panel"
     },
     "tray": {
         "icon-size": 18,

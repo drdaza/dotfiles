@@ -1,0 +1,16 @@
+// Let drdaza turn Docker on/off without a password, from the svc-panel popup
+// (waybar Docker icon). Granted: start/stop/restart/reset-failed on
+// docker.service and docker.socket, from the local active session only.
+// Everything else (other units, enable/mask, SSH sessions) still asks.
+// reset-failed is needed to recover from systemd's start-limit-hit (3 starts
+// per minute), which otherwise also takes docker.socket down.
+// Being in the `docker` group is already root-equivalent, so this adds no
+// real privilege. Install: sudo install -m644 <this> /etc/polkit-1/rules.d/
+polkit.addRule(function (action, subject) {
+    if (action.id == "org.freedesktop.systemd1.manage-units" &&
+        ["docker.service", "docker.socket"].indexOf(action.lookup("unit")) >= 0 &&
+        ["start", "stop", "restart", "reset-failed"].indexOf(action.lookup("verb")) >= 0 &&
+        subject.user == "drdaza" && subject.local && subject.active) {
+        return polkit.Result.YES;
+    }
+});
