@@ -6,7 +6,6 @@ hl.config({
     master = {
         new_status           = "slave",
         mfact                = 0.5,
-        special_scale_factor = 0.8,
     },
 
     misc = {
